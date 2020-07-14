@@ -1,4 +1,5 @@
 # Directory structure
+By installing or cloning the package, you'll find the **scss** folder who contain multiple sub-folders and one file.
 
 ```bash
      scss
